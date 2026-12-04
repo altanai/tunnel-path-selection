@@ -3,7 +3,7 @@
 
 
 tsvwg                                                           A. Bisht
-Internet-Draft                                              Cisco Meraki
+Internet-Draft                                             Cisco Systems
 Intended status: Standards Track                         14 October 2025
 Expires: 17 April 2026
 
@@ -2027,5 +2027,5 @@ Acknowledgments
 Author's Address
 
    Altanai Bisht
-   Cisco Meraki
+   Cisco Systems
    Email: albisht@cisco.com
